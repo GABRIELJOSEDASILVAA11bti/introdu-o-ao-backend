@@ -1,0 +1,15 @@
+{
+  "name": "front-e-back2",
+  "version": "1.0.0",
+  "description": "primeiro projeto utilizando node",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "\"Gabriel José\"",
+  "license": "ISC",
+  "keywords": [],
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
